@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Outfit", sans-serif;
+    color: hsl(30, 10%, 34%);
+    background: hsl(30, 54%, 90%);
+
+}
+.main{
+    width: 1200px;
+    margin-inline: auto; 
+    margin-top: 40px;
+    margin-bottom: 40px;
+    background: hsl(0, 0%, 100%);
+    padding: 40px;
+    border-radius: 20px;
+    
+}
+img{
+    width: 100%;
+    border-radius: 15px;
+    
+    
+}
+h1{
+    font-family: "Young Serif",
+            serif;
+}
+h2{
+    font-family: "Young Serif",
+            serif;
+    color: hsl(14, 45%, 36%);        
+}
+.prep{
+    padding: 20px;
+    background: hsl(330, 100%, 98%);
+    border-radius: 10px;
+}
+.prep h3{
+    color: hsl(332, 51%, 32%);
+}
+.ingredient{
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+.instructions{
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+.instructions ol li::marker,
+.nutrition .nutrition-row span.num{
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+
+.nutrition-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid hsl(30, 18%, 87%)
+}
+
+@media(max-width: 600px){
+    body{
+        margin: 0;
+    }
+    .main{
+     width: 100%;    
+    height: 100%; 
+    margin: 0;
+    border-radius: 0;
+    }
+   
+}
